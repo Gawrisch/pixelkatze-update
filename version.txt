@@ -1,0 +1,6 @@
+pixelkatze-update 1
+build 2026122300
+name 23.12
+size 1374848
+sha256 ea67b1084cc2521a0879132c9759e6035a25b2370e63328c5a36a0f2a71fbd8f
+file pixelkatze-2026122300.bin
